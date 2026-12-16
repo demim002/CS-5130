@@ -1,0 +1,13 @@
+run scripts in this order
+
+1. ScoreMorals.py
+  1.2 analytics/moralscore_visual.py 
+2. LLMSupportQuote.py
+3. LLMMoralProfile.py
+
+---------------------------
+for analysis of profiles
+
+1. HeirarchicalVisual.py
+2. ClusterVisual.py
+3. Wordmap.py
