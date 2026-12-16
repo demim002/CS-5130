@@ -17,6 +17,7 @@
 
 ---
 **1. How to run this project**
+- install packages in `requirements.txt` file
 - go to root of `main.py`, run each step and build the IR
 - go to root of `app.py`, execute `streamlit run app.py` to build the streamlit user interface and can play with it.
 

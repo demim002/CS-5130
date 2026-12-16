@@ -36,7 +36,7 @@ def main():
     # Step 4: build the retrieval query
     #-----------------------------------------
     '''Can execute IR after step 1 is done'''
-    #from src.RAG.pipeline import rag_query
+    # from src.RAG.pipeline import rag_query
     # question1 = "What motivated American diplomats to pursue careers in international development?"
     # question2 = "What challenges did American diplomats encounter during the Cold War?"
     # answer, _ = rag_query(question2, top_k=5)
