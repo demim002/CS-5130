@@ -1,0 +1,8 @@
+pymupdf
+sentence-transformers
+chromadb
+tqdm
+ollama
+emfdscore
+spacy
+wordcloud
