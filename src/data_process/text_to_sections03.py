@@ -2,10 +2,11 @@ import re
 
 
 '''
-We'll use the exact markers TABLE OF CONTENTS , INTERVIEW, and END OF INTERVIEW.
+use markers TABLE OF CONTENTS , INTERVIEW, and END OF INTERVIEW to extract content
 '''
 def find_marker(lines, marker):
 
+    # iterate line by line to get the target marker
     for i, line in enumerate(lines):
 
         if line.strip().upper() == marker:
@@ -15,11 +16,11 @@ def find_marker(lines, marker):
 
 
 '''
-split the section into 3 parts, interview date, background, and interviews conversation
+split the section into 3 parts, interview date, background, and interview conversations
 '''
 def extract_sections(pages):
 
-    # Combine all pages while preserving line breaks
+    # combine all pages while preserving line breaks
     full_text = "\n".join(
         page["text"] for page in pages
     )
@@ -39,20 +40,20 @@ def extract_sections(pages):
                 break
 
     if interview_index == -1:
-        raise ValueError("Interview markers and Q: marker not found")
+        raise ValueError("'INTERVIEW' marker and 'Q:' marker not found")
 
-    # Header and policy
+    # find headers
     header_lines = (
         lines[:toc_index] if toc_index != -1 else lines[:interview_index]
     )
 
-    # Profile / background
+    # get the background of interviewee
     if toc_index != -1 and toc_index < interview_index:
         profile_lines = lines[toc_index + 1:interview_index]
     else:
         profile_lines = []
 
-    # Actual interview
+    # extract interview Q&As
     interview_lines = lines[interview_index + 1:end_index]
 
     return {

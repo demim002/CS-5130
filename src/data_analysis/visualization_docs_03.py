@@ -1,9 +1,13 @@
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+from src.data_analysis.config import df_docs
 
-from .config import df_docs
 
+
+'''
+basic visualization for all documents
+'''
 def visual_docs():
 
     #************************************

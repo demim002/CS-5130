@@ -2,9 +2,13 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
 
+from src.data_analysis.config import df_docs, df_qa
 
-from .config import df_docs, df_qa
 
+
+'''
+basic visualization for Q&As
+'''
 def visual_qa():
 
     #***********************************************

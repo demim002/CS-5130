@@ -6,3 +6,7 @@ ollama
 emfdscore
 spacy
 wordcloud
+transformers 
+accelerate 
+torch
+streamlit

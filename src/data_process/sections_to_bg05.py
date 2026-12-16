@@ -17,11 +17,3 @@ def extract_interview_date(header_text):
         return match.group(1).strip()
 
     return ""
-
-
-'''
-Extract the interviewee backgroud? CAN NOT DO THIS PART.
-'''
-def extract_background(interview_text):
-    return ""
-

@@ -1,10 +1,11 @@
 import json
-
-from .config import OUTPUT_FILE
-
+from src.data_process.config import OUTPUT_FILE
 
 
 
+'''
+save to json file for all info from 500 pdfs 
+'''
 def output_json(records):
 
      # Create data directory if it doesn't exist
@@ -12,7 +13,6 @@ def output_json(records):
 
     # Save all interviews into one JSON file
     with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
-
         json.dump(
             records,
             file,

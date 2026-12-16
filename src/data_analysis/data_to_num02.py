@@ -1,8 +1,10 @@
 import pandas as pd
+from src.data_analysis.load_data01 import load_data
 
-from .load_data01 import load_data
 
-
+'''
+turn categorical data to numerical
+'''
 def text_to_numerical():
 
     # Loading json data
